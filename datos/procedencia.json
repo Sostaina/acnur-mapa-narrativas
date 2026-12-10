@@ -1,0 +1,252 @@
+{
+ "principal": {
+  "key": "principal",
+  "dir": "mapa-1-1-v4",
+  "nombre": "Búsqueda principal",
+  "eq": "eq-20261210T185023",
+  "creada": "2026-12-10T18:50:23.897040+00:00",
+  "query": "title_and_abstract.search:(refugee OR refugees OR \"asylum seeker\" OR \"asylum seekers\" OR asylum OR \"forced displacement\") AND (narrative OR narratives OR framing OR frame OR frames OR representation OR discourse OR \"media coverage\" OR securitization OR securitisation OR othering OR dehumanization OR \"white saviour\" OR \"white savior\" OR humanitarianism OR \"humanitarian aid\" OR charity OR victimhood OR \"threat perception\") AND (attitudes OR experiment OR experimental OR \"survey experiment\" OR \"public opinion\" OR \"hate speech\" OR \"policy support\" OR \"framing effects\" OR prejudice OR \"audience reception\" OR donation) AND NOT (PTSD OR \"posttraumatic stress\" OR \"mental health\" OR psychotherapy OR trauma OR \"medical students\"),from_publication_date:2015-01-01,type:article|review|preprint",
+  "tope": 2500,
+  "total_db": 20210,
+  "sembrados": 2500,
+  "rechazados": 130,
+  "aceptados": 53,
+  "filtros": [],
+  "truncada": true,
+  "manifest": {
+   "schema_version": "1",
+   "corpus_hash": "55299e2e46ba8c7ebdf44fd757cdfd4e4c3bee03d0a4250c4a3715fbb56a52e9",
+   "lib_version": "0.15.1",
+   "created_at": "2026-12-10T19:23:23.665027Z",
+   "openalex_version": null,
+   "equations": [
+    {
+     "equation_id": "eq-20261210T185023",
+     "query": "title_and_abstract.search:(refugee OR refugees OR \"asylum seeker\" OR \"asylum seekers\" OR asylum OR \"forced displacement\") AND (narrative OR narratives OR framing OR frame OR frames OR representation OR discourse OR \"media coverage\" OR securitization OR securitisation OR othering OR dehumanization OR \"white saviour\" OR \"white savior\" OR humanitarianism OR \"humanitarian aid\" OR charity OR victimhood OR \"threat perception\") AND (attitudes OR experiment OR experimental OR \"survey experiment\" OR \"public opinion\" OR \"hate speech\" OR \"policy support\" OR \"framing effects\" OR prejudice OR \"audience reception\" OR donation) AND NOT (PTSD OR \"posttraumatic stress\" OR \"mental health\" OR psychotherapy OR trauma OR \"medical students\"),from_publication_date:2015-01-01,type:article|review|preprint",
+     "translation_report": [
+      "query nativa OpenAlex, sin traducción"
+     ],
+     "engine": "openalex",
+     "params": {
+      "raw_query": "title_and_abstract.search:(refugee OR refugees OR \"asylum seeker\" OR \"asylum seekers\" OR asylum OR \"forced displacement\") AND (narrative OR narratives OR framing OR frame OR frames OR representation OR discourse OR \"media coverage\" OR securitization OR securitisation OR othering OR dehumanization OR \"white saviour\" OR \"white savior\" OR humanitarianism OR \"humanitarian aid\" OR charity OR victimhood OR \"threat perception\") AND (attitudes OR experiment OR experimental OR \"survey experiment\" OR \"public opinion\" OR \"hate speech\" OR \"policy support\" OR \"framing effects\" OR prejudice OR \"audience reception\" OR donation) AND NOT (PTSD OR \"posttraumatic stress\" OR \"mental health\" OR psychotherapy OR trauma OR \"medical students\"),from_publication_date:2015-01-01,type:article|review|preprint",
+      "exclude": [],
+      "max_results": 2500,
+      "native": true,
+      "min_year": null,
+      "max_year": null,
+      "executed_query": "title_and_abstract.search:(refugee OR refugees OR \"asylum seeker\" OR \"asylum seekers\" OR asylum OR \"forced displacement\") AND (narrative OR narratives OR framing OR frame OR frames OR representation OR discourse OR \"media coverage\" OR securitization OR securitisation OR othering OR dehumanization OR \"white saviour\" OR \"white savior\" OR humanitarianism OR \"humanitarian aid\" OR charity OR victimhood OR \"threat perception\") AND (attitudes OR experiment OR experimental OR \"survey experiment\" OR \"public opinion\" OR \"hate speech\" OR \"policy support\" OR \"framing effects\" OR prejudice OR \"audience reception\" OR donation) AND NOT (PTSD OR \"posttraumatic stress\" OR \"mental health\" OR psychotherapy OR trauma OR \"medical students\"),from_publication_date:2015-01-01,type:article|review|preprint",
+      "translation_report": [
+       "query nativa OpenAlex, sin traducción"
+      ]
+     },
+     "created_at": "2026-12-10T18:50:23.897040+00:00"
+    }
+   ],
+   "chaining": null,
+   "preprocessors": [],
+   "filters": [],
+   "enrichers": [
+    {
+     "name": "openalex_cited_by",
+     "params": {
+      "resolved": "202",
+      "total": "53"
+     }
+    }
+   ]
+  },
+  "hash_etiquetas": "6302490c9739db6446029e16e6e57fbb9fbdbf5ae70fb57c125394cd068e1cef",
+  "hash_top": "b0660df50e3ee81ca98ec6fefa82cd9784e9bafce9a017830c4d06e927cc3017",
+  "hash_parquet": "a8d1e6b99a7ae4ab9ad2d59d22a1176ca345fdb3d7bf5b67cca02e43eb9dcee4",
+  "dups_etq": 0,
+  "dups_b2g": 130,
+  "rech_idioma": 0,
+  "validos": 2370,
+  "c_siembra": "D-018"
+ },
+ "securitizacion": {
+  "key": "securitizacion",
+  "dir": "mapa-1-1-securitizacion",
+  "nombre": "Búsqueda dedicada: securitización",
+  "eq": "eq-20261210T185347",
+  "creada": "2026-12-10T18:53:47.026470+00:00",
+  "query": "title_and_abstract.search:(refugee OR refugees OR \"asylum seeker\" OR \"asylum seekers\" OR asylum OR \"forced displacement\") AND (securitization OR securitisation OR securitizing OR \"security threat\" OR \"border security\" OR \"national security\") AND (media OR discourse OR narrative OR framing OR attitudes OR \"public opinion\" OR rhetoric) AND NOT (PTSD OR \"posttraumatic stress\" OR \"mental health\" OR psychotherapy OR trauma OR \"medical students\"),from_publication_date:2015-01-01,type:article|review|preprint",
+  "tope": 1000,
+  "total_db": 741,
+  "sembrados": 741,
+  "rechazados": 33,
+  "aceptados": 4,
+  "filtros": [],
+  "truncada": false,
+  "manifest": {
+   "schema_version": "1",
+   "corpus_hash": "2dcaf3d64245a97a83301c4db4423807d2d19600149ec449c706d862a1cd1758",
+   "lib_version": "0.15.1",
+   "created_at": "2026-12-10T19:23:50.294581Z",
+   "openalex_version": null,
+   "equations": [
+    {
+     "equation_id": "eq-20261210T185347",
+     "query": "title_and_abstract.search:(refugee OR refugees OR \"asylum seeker\" OR \"asylum seekers\" OR asylum OR \"forced displacement\") AND (securitization OR securitisation OR securitizing OR \"security threat\" OR \"border security\" OR \"national security\") AND (media OR discourse OR narrative OR framing OR attitudes OR \"public opinion\" OR rhetoric) AND NOT (PTSD OR \"posttraumatic stress\" OR \"mental health\" OR psychotherapy OR trauma OR \"medical students\"),from_publication_date:2015-01-01,type:article|review|preprint",
+     "translation_report": [
+      "query nativa OpenAlex, sin traducción"
+     ],
+     "engine": "openalex",
+     "params": {
+      "raw_query": "title_and_abstract.search:(refugee OR refugees OR \"asylum seeker\" OR \"asylum seekers\" OR asylum OR \"forced displacement\") AND (securitization OR securitisation OR securitizing OR \"security threat\" OR \"border security\" OR \"national security\") AND (media OR discourse OR narrative OR framing OR attitudes OR \"public opinion\" OR rhetoric) AND NOT (PTSD OR \"posttraumatic stress\" OR \"mental health\" OR psychotherapy OR trauma OR \"medical students\"),from_publication_date:2015-01-01,type:article|review|preprint",
+      "exclude": [],
+      "max_results": 1000,
+      "native": true,
+      "min_year": null,
+      "max_year": null,
+      "executed_query": "title_and_abstract.search:(refugee OR refugees OR \"asylum seeker\" OR \"asylum seekers\" OR asylum OR \"forced displacement\") AND (securitization OR securitisation OR securitizing OR \"security threat\" OR \"border security\" OR \"national security\") AND (media OR discourse OR narrative OR framing OR attitudes OR \"public opinion\" OR rhetoric) AND NOT (PTSD OR \"posttraumatic stress\" OR \"mental health\" OR psychotherapy OR trauma OR \"medical students\"),from_publication_date:2015-01-01,type:article|review|preprint",
+      "translation_report": [
+       "query nativa OpenAlex, sin traducción"
+      ]
+     },
+     "created_at": "2026-12-10T18:53:47.026470+00:00"
+    }
+   ],
+   "chaining": null,
+   "preprocessors": [],
+   "filters": [],
+   "enrichers": []
+  },
+  "hash_etiquetas": "984bf42b6dbc9f4dc7f424fbb07e864f4a7327ab7ae0f3c925a25d41adcc65c6",
+  "hash_top": "531db9c38bd2b910d84b21ff0f21c80012dad1b68cf759fb29dd9ccd86c99ca2",
+  "hash_parquet": "41fed4d2c72bc20c11d848d9700dbe96121a38352d5c650d02c3fb2febe88196",
+  "dups_etq": 0,
+  "dups_b2g": 33,
+  "rech_idioma": 0,
+  "validos": 708,
+  "c_siembra": "D-019"
+ },
+ "eurocentrismo": {
+  "key": "eurocentrismo",
+  "dir": "mapa-1-1-eurocentrismo",
+  "nombre": "Búsqueda dedicada: eurocentrismo y otredad",
+  "eq": "eq-20261210T185426",
+  "creada": "2026-12-10T18:54:26.888320+00:00",
+  "query": "title_and_abstract.search:(refugee OR refugees OR \"asylum seeker\" OR \"asylum seekers\" OR asylum OR \"forced displacement\") AND (eurocentrism OR eurocentric OR \"white saviour\" OR \"white savior\" OR coloniality OR decolonial OR postcolonial OR orientalism OR racialization OR \"global south\") AND (narrative OR representation OR discourse OR media OR framing OR humanitarian) AND NOT (PTSD OR \"posttraumatic stress\" OR \"mental health\" OR psychotherapy OR trauma OR \"medical students\"),from_publication_date:2015-01-01,type:article|review|preprint",
+  "tope": 1000,
+  "total_db": 1000,
+  "sembrados": 1000,
+  "rechazados": 0,
+  "aceptados": 0,
+  "filtros": [],
+  "truncada": true,
+  "manifest": {
+   "schema_version": "1",
+   "corpus_hash": "bfe2fc6c2449676444e0cf3d13bc19e7889fbf9eed53f8eb5cdd48eac262503d",
+   "lib_version": "0.15.1",
+   "created_at": "2026-12-10T19:28:05.098066Z",
+   "openalex_version": null,
+   "equations": [
+    {
+     "equation_id": "eq-20261210T185426",
+     "query": "title_and_abstract.search:(refugee OR refugees OR \"asylum seeker\" OR \"asylum seekers\" OR asylum OR \"forced displacement\") AND (eurocentrism OR eurocentric OR \"white saviour\" OR \"white savior\" OR coloniality OR decolonial OR postcolonial OR orientalism OR racialization OR \"global south\") AND (narrative OR representation OR discourse OR media OR framing OR humanitarian) AND NOT (PTSD OR \"posttraumatic stress\" OR \"mental health\" OR psychotherapy OR trauma OR \"medical students\"),from_publication_date:2015-01-01,type:article|review|preprint",
+     "translation_report": [
+      "query nativa OpenAlex, sin traducción"
+     ],
+     "engine": "openalex",
+     "params": {
+      "raw_query": "title_and_abstract.search:(refugee OR refugees OR \"asylum seeker\" OR \"asylum seekers\" OR asylum OR \"forced displacement\") AND (eurocentrism OR eurocentric OR \"white saviour\" OR \"white savior\" OR coloniality OR decolonial OR postcolonial OR orientalism OR racialization OR \"global south\") AND (narrative OR representation OR discourse OR media OR framing OR humanitarian) AND NOT (PTSD OR \"posttraumatic stress\" OR \"mental health\" OR psychotherapy OR trauma OR \"medical students\"),from_publication_date:2015-01-01,type:article|review|preprint",
+      "exclude": [],
+      "max_results": 1000,
+      "native": true,
+      "min_year": null,
+      "max_year": null,
+      "executed_query": "title_and_abstract.search:(refugee OR refugees OR \"asylum seeker\" OR \"asylum seekers\" OR asylum OR \"forced displacement\") AND (eurocentrism OR eurocentric OR \"white saviour\" OR \"white savior\" OR coloniality OR decolonial OR postcolonial OR orientalism OR racialization OR \"global south\") AND (narrative OR representation OR discourse OR media OR framing OR humanitarian) AND NOT (PTSD OR \"posttraumatic stress\" OR \"mental health\" OR psychotherapy OR trauma OR \"medical students\"),from_publication_date:2015-01-01,type:article|review|preprint",
+      "translation_report": [
+       "query nativa OpenAlex, sin traducción"
+      ]
+     },
+     "created_at": "2026-12-10T18:54:26.888320+00:00"
+    }
+   ],
+   "chaining": null,
+   "preprocessors": [],
+   "filters": [],
+   "enrichers": []
+  },
+  "hash_etiquetas": "478564b0d125eca540a4869c052dd6477deb473f8e453f0558ff8ffc6eb16872",
+  "hash_top": "4b81c151696c6115d506069e85eb7c36e185146d05435fa832e277f683a5b6bc",
+  "hash_parquet": "113d798f9eb6b54748034c1efd0d29907f66dd73294e3298723877c8754382b3",
+  "dups_etq": 12,
+  "dups_b2g": 0,
+  "rech_idioma": 0,
+  "validos": 988,
+  "c_siembra": "D-020"
+ },
+ "espana": {
+  "key": "espana",
+  "dir": "mapa-1-1-espana",
+  "nombre": "Búsqueda dedicada: España y Europa",
+  "eq": "eq-20261210T191513",
+  "creada": "2026-12-10T19:15:13.343775+00:00",
+  "query": "title_and_abstract.search:((refugiados OR refugiadas OR \"personas refugiadas\" OR \"solicitantes de asilo\" OR \"solicitantes de protección\" OR asilo) AND (narrativa OR narrativas OR discurso OR encuadre OR framing OR representación OR prensa OR medios OR \"opinión pública\" OR actitudes OR xenofobia OR \"discurso de odio\" OR percepción)) OR ((refugee OR refugees OR \"asylum seeker\" OR \"asylum seekers\" OR asylum) AND (Spain OR Spanish OR Catalonia OR Catalan OR Madrid OR Andalusia OR \"Southern Europe\" OR Mediterranean) AND (narrative OR narratives OR framing OR media OR discourse OR attitudes OR \"public opinion\" OR \"hate speech\" OR representation)),from_publication_date:2015-01-01,type:article|review|preprint",
+  "tope": 1500,
+  "total_db": 1500,
+  "sembrados": 1500,
+  "rechazados": 477,
+  "aceptados": 16,
+  "filtros": [
+   {
+    "nombre": "filter:language",
+    "criterio": "filter:language:in:['en', 'es', 'ca']",
+    "antes": 1500,
+    "despues": 1029
+   }
+  ],
+  "truncada": true,
+  "manifest": {
+   "schema_version": "1",
+   "corpus_hash": "b391f0f39c5e0cb3bd02d4c8a3f66ac9305ccb4ede9a14fc957c25bd6e0cbc8c",
+   "lib_version": "0.15.1",
+   "created_at": "2026-12-10T19:21:12.239359Z",
+   "openalex_version": null,
+   "equations": [
+    {
+     "equation_id": "eq-20261210T191513",
+     "query": "title_and_abstract.search:((refugiados OR refugiadas OR \"personas refugiadas\" OR \"solicitantes de asilo\" OR \"solicitantes de protección\" OR asilo) AND (narrativa OR narrativas OR discurso OR encuadre OR framing OR representación OR prensa OR medios OR \"opinión pública\" OR actitudes OR xenofobia OR \"discurso de odio\" OR percepción)) OR ((refugee OR refugees OR \"asylum seeker\" OR \"asylum seekers\" OR asylum) AND (Spain OR Spanish OR Catalonia OR Catalan OR Madrid OR Andalusia OR \"Southern Europe\" OR Mediterranean) AND (narrative OR narratives OR framing OR media OR discourse OR attitudes OR \"public opinion\" OR \"hate speech\" OR representation)),from_publication_date:2015-01-01,type:article|review|preprint",
+     "translation_report": [
+      "query nativa OpenAlex, sin traducción"
+     ],
+     "engine": "openalex",
+     "params": {
+      "raw_query": "title_and_abstract.search:((refugiados OR refugiadas OR \"personas refugiadas\" OR \"solicitantes de asilo\" OR \"solicitantes de protección\" OR asilo) AND (narrativa OR narrativas OR discurso OR encuadre OR framing OR representación OR prensa OR medios OR \"opinión pública\" OR actitudes OR xenofobia OR \"discurso de odio\" OR percepción)) OR ((refugee OR refugees OR \"asylum seeker\" OR \"asylum seekers\" OR asylum) AND (Spain OR Spanish OR Catalonia OR Catalan OR Madrid OR Andalusia OR \"Southern Europe\" OR Mediterranean) AND (narrative OR narratives OR framing OR media OR discourse OR attitudes OR \"public opinion\" OR \"hate speech\" OR representation)),from_publication_date:2015-01-01,type:article|review|preprint",
+      "exclude": [],
+      "max_results": 1500,
+      "native": true,
+      "min_year": null,
+      "max_year": null,
+      "executed_query": "title_and_abstract.search:((refugiados OR refugiadas OR \"personas refugiadas\" OR \"solicitantes de asilo\" OR \"solicitantes de protección\" OR asilo) AND (narrativa OR narrativas OR discurso OR encuadre OR framing OR representación OR prensa OR medios OR \"opinión pública\" OR actitudes OR xenofobia OR \"discurso de odio\" OR percepción)) OR ((refugee OR refugees OR \"asylum seeker\" OR \"asylum seekers\" OR asylum) AND (Spain OR Spanish OR Catalonia OR Catalan OR Madrid OR Andalusia OR \"Southern Europe\" OR Mediterranean) AND (narrative OR narratives OR framing OR media OR discourse OR attitudes OR \"public opinion\" OR \"hate speech\" OR representation)),from_publication_date:2015-01-01,type:article|review|preprint",
+      "translation_report": [
+       "query nativa OpenAlex, sin traducción"
+      ]
+     },
+     "created_at": "2026-12-10T19:15:13.343775+00:00"
+    }
+   ],
+   "chaining": null,
+   "preprocessors": [],
+   "filters": [
+    {
+     "name": "filter:language",
+     "criteria": "filter:language:in:['en', 'es', 'ca']",
+     "count_before": 1500,
+     "count_after": 1029
+    }
+   ],
+   "enrichers": []
+  },
+  "hash_etiquetas": "7cf2b220871785d7bb61e237fc9e85a115826745305b327b1df4e2d41b1998fc",
+  "hash_top": "5d16c7feececfca14fba5131d54e08763c2bb7715a74af56de659fbf2096e779",
+  "hash_parquet": "0b0733481cc22f0aaec403ead63dac88162af4f2c5d20c041bf1b4aeff2d4153",
+  "dups_etq": 0,
+  "dups_b2g": 6,
+  "rech_idioma": 471,
+  "validos": 1023,
+  "c_siembra": "D-021"
+ }
+}
