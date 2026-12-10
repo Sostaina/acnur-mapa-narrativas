@@ -62,7 +62,7 @@
   "dups_b2g": 130,
   "rech_idioma": 0,
   "validos": 2370,
-  "c_siembra": "D-018"
+  "c_siembra": "D-025"
  },
  "securitizacion": {
   "key": "securitizacion",
@@ -119,7 +119,7 @@
   "dups_b2g": 33,
   "rech_idioma": 0,
   "validos": 708,
-  "c_siembra": "D-019"
+  "c_siembra": "D-026"
  },
  "eurocentrismo": {
   "key": "eurocentrismo",
@@ -176,7 +176,7 @@
   "dups_b2g": 0,
   "rech_idioma": 0,
   "validos": 988,
-  "c_siembra": "D-020"
+  "c_siembra": "D-027"
  },
  "espana": {
   "key": "espana",
@@ -247,6 +247,6 @@
   "dups_b2g": 6,
   "rech_idioma": 471,
   "validos": 1023,
-  "c_siembra": "D-021"
+  "c_siembra": "D-028"
  }
 }
