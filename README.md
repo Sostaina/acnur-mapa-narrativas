@@ -1,6 +1,6 @@
 # Mapa 1.1. Narrativas dominantes y su efecto
 
-Borrador de trabajo de la revisión bibliográfica base sobre nuevas narrativas en refugio y asilo, apartado 1.1, preparado por Sostaina para el Comité Español de ACNUR.
+Borrador de trabajo de la revisión bibliográfica base sobre nuevas narrativas en refugio y asilo, apartado 1.1, preparado por Sostaina. Elaborado con asistencia de inteligencia artificial: la declaración completa está en el Anexo E del libro.
 
 **Léelo en línea:** https://sostaina.github.io/acnur-mapa-narrativas/
 

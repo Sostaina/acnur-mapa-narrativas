@@ -5031,7 +5031,7 @@
  "L-001": {
   "id": "L-001",
   "k": "limitacion",
-  "t": "3 de las 4 búsquedas llegaron al tope de resultados que pedí (búsqueda principal, eurocentrismo y otredad, españa y europa): hay papers que cumplen la ecuación y no entraron.",
+  "t": "3 de las 4 búsquedas llegaron al tope de resultados fijado (búsqueda principal, eurocentrismo y otredad, españa y europa): hay papers que cumplen la ecuación y no entraron.",
   "p": [],
   "n": null,
   "how": "Se compara el número de papers sembrados con el parámetro --max-results. Si son iguales, OpenAlex pudo devolver más; b2g no lo avisa.",
@@ -6035,23 +6035,23 @@
   "t": "Pregunta de investigación: ¿qué evidencia empírica existe sobre el efecto (en actitudes, empatía, apoyo a políticas de asilo o discurso de odio) de las narrativas dominantes sobre refugio y asilo (victimización, amenaza, caridad, securitización, eurocentrismo y otredad), y cómo varía ese efecto según el contexto (España y Europa frente a otros contextos, incluido el Sur global)?",
   "p": [],
   "n": null,
-  "how": "Formulada por la analista como borrador y validada por el PO: «la pregunta está bien».",
+  "how": "Formulada por el equipo de análisis como borrador y validada en la sesión de trabajo.",
   "ws": [],
   "src": [
    [
     "Procedencia",
-    "Conversación con el PO, sesión del 10 de diciembre de 2026"
+    "Sesión de trabajo del 10 de diciembre de 2026"
    ],
    [
     "Origen",
-    "Apartado 1.1 de los términos de referencia del Comité Español de ACNUR"
+    "Apartado 1.1 de los términos de referencia"
    ]
   ]
  },
  "L-004": {
   "id": "L-004",
   "k": "limitacion",
-  "t": "La heurística de evidencia se equivoca. En una revisión informal de 20 papers etiquetados como experimentales, la analista estimó unos 15 correctos; los demás eran falsos positivos.",
+  "t": "La heurística de evidencia se equivoca. En una revisión informal de 20 papers etiquetados como experimentales, el equipo de análisis estimó unos 15 correctos; los demás eran falsos positivos.",
   "p": [
    1402,
    1506,
@@ -6060,7 +6060,7 @@
    2160
   ],
   "n": 5,
-  "how": "Estimación informal de la analista sobre una muestra aleatoria (semilla 7, n = 20) de la clase experimental, leyendo título y fragmento. No es una medición reproducible de precisión. Los papers listados son los falsos positivos que se anotaron: cartografía climática, un ensayo aleatorizado sobre violencia en adolescentes, un experimento natural de mercado laboral, un análisis cualitativo y un experimento de discriminación laboral.",
+  "how": "Estimación informal del equipo de análisis sobre una muestra aleatoria (semilla 7, n = 20) de la clase experimental, leyendo título y fragmento. No es una medición reproducible de precisión. Los papers listados son los falsos positivos que se anotaron: cartografía climática, un ensayo aleatorizado sobre violencia en adolescentes, un experimento natural de mercado laboral, un análisis cualitativo y un experimento de discriminación laboral.",
   "ws": [
    "principal"
   ],
@@ -6100,6 +6100,21 @@
    [
     "Archivo",
     "mapa-1-1-v4/top.json"
+   ]
+  ]
+ },
+ "L-006": {
+  "id": "L-006",
+  "k": "limitacion",
+  "t": "La literatura gris (informes, guías, evaluaciones de campañas) no está en el corpus: OpenAlex indexa sobre todo literatura académica.",
+  "p": [],
+  "n": null,
+  "how": "Decisión de alcance: abordarla después; no se corrió ninguna búsqueda de literatura gris.",
+  "ws": [],
+  "src": [
+   [
+    "Procedencia",
+    "Sesión de trabajo del 10 de diciembre de 2026"
    ]
   ]
  },
@@ -8457,12 +8472,12 @@
   "t": "La búsqueda se centra en el efecto, no solo en cómo se construye cada narrativa.",
   "p": [],
   "n": null,
-  "how": "Decisión 1 de la sesión: «centremos en el efecto».",
+  "how": "Decisión 1 de la sesión de trabajo.",
   "ws": [],
   "src": [
    [
     "Procedencia",
-    "Conversación con el PO, sesión del 10 de diciembre de 2026"
+    "Sesión de trabajo del 10 de diciembre de 2026"
    ]
   ]
  },
@@ -8472,12 +8487,12 @@
   "t": "Enfoque: una búsqueda por narrativa, además de una ecuación amplia. Después se refina por narrativa con lo que muestre el mapa.",
   "p": [],
   "n": null,
-  "how": "Decisión 2 de la sesión: «así está bien».",
+  "how": "Decisión 2 de la sesión de trabajo.",
   "ws": [],
   "src": [
    [
     "Procedencia",
-    "Conversación con el PO, sesión del 10 de diciembre de 2026"
+    "Sesión de trabajo del 10 de diciembre de 2026"
    ]
   ]
  },
@@ -8487,19 +8502,19 @@
   "t": "Se empieza con un one-shot (seed, chain, build, read) y luego se profundiza, un apartado a la vez, retroalimentando la ecuación.",
   "p": [],
   "n": null,
-  "how": "Decisión 3 de la sesión; el PO pidió ir apartado por apartado viendo resultados.",
+  "how": "Decisión 3 de la sesión de trabajo: ir apartado por apartado, viendo resultados.",
   "ws": [],
   "src": [
    [
     "Procedencia",
-    "Conversación con el PO, sesión del 10 de diciembre de 2026"
+    "Sesión de trabajo del 10 de diciembre de 2026"
    ]
   ]
  },
  "P-005": {
   "id": "P-005",
   "k": "decision",
-  "t": "Corte temporal: publicaciones desde 2015. En la iteración 2 se probó 2025 y el PO lo corrigió: «deja 2015, ese es el corte».",
+  "t": "Corte temporal: publicaciones desde 2015. En la iteración 2 se probó 2025 y se corrigió: el corte quedó en 2015.",
   "p": [],
   "n": null,
   "how": "Decisión 4 de la sesión, corregida en la iteración 3. La iteración 2 conserva 2025 como registro.",
@@ -8507,7 +8522,7 @@
   "src": [
    [
     "Procedencia",
-    "Conversación con el PO, sesión del 10 de diciembre de 2026"
+    "Sesión de trabajo del 10 de diciembre de 2026"
    ]
   ]
  },
@@ -8522,22 +8537,22 @@
   "src": [
    [
     "Procedencia",
-    "Conversación con el PO, sesión del 10 de diciembre de 2026"
+    "Sesión de trabajo del 10 de diciembre de 2026"
    ]
   ]
  },
  "P-007": {
   "id": "P-007",
   "k": "decision",
-  "t": "Cada paso se hace «con intención, uno a uno», con una bitácora de cada comando para entender la fricción.",
+  "t": "Cada paso se hace con intención, uno a uno, con una bitácora de cada comando para entender la fricción.",
   "p": [],
   "n": null,
-  "how": "Petición del PO durante la sesión; ver anexo de bitácora.",
+  "how": "Petición hecha durante la sesión de trabajo; ver anexo de bitácora.",
   "ws": [],
   "src": [
    [
     "Procedencia",
-    "Conversación con el PO, sesión del 10 de diciembre de 2026"
+    "Sesión de trabajo del 10 de diciembre de 2026"
    ],
    [
     "Archivo",
@@ -8556,7 +8571,7 @@
   "src": [
    [
     "Procedencia",
-    "Conversación con el PO, sesión del 10 de diciembre de 2026"
+    "Sesión de trabajo del 10 de diciembre de 2026"
    ]
   ]
  },
@@ -8571,17 +8586,17 @@
   "src": [
    [
     "Procedencia",
-    "Conversación con el PO, sesión del 10 de diciembre de 2026"
+    "Sesión de trabajo del 10 de diciembre de 2026"
    ]
   ]
  },
- "L-006": {
-  "id": "L-006",
+ "L-007": {
+  "id": "L-007",
   "k": "limitacion",
   "t": "Las seis narrativas del TdR se mapean a cinco etiquetas: eurocentrismo y otredad comparten etiqueta, así que el mapa no puede separarlas.",
   "p": [],
   "n": null,
-  "how": "Decisión de la analista al definir NARRATIVAS en scripts/reglas.py; no se probó una etiqueta aparte para otredad.",
+  "how": "Decisión del equipo de análisis al definir NARRATIVAS en scripts/reglas.py; no se probó una etiqueta aparte para otredad.",
   "ws": [],
   "src": [
    [
@@ -13805,12 +13820,12 @@
   "t": "Iteración 1: Primera pasada: términos de efecto amplios («effect», «impact») y sin exclusiones. Trajo ruido clínico (PTSD, salud mental).",
   "p": [],
   "n": null,
-  "how": "Ecuación registrada en b2g (eq-20261210T183615); el cambio respecto a la anterior lo decidió la analista a partir de los centrales y la periferia de la iteración previa.",
+  "how": "Ecuación registrada en b2g (eq-20261210T183615); el cambio respecto a la anterior lo decidió el equipo de análisis a partir de los centrales y la periferia de la iteración previa.",
   "ws": [],
   "src": [
    [
     "Procedencia",
-    "Conversación con el PO, sesión del 10 de diciembre de 2026"
+    "Sesión de trabajo del 10 de diciembre de 2026"
    ],
    [
     "Ecuación",
@@ -13824,12 +13839,12 @@
   "t": "Iteración 2: Se quitaron «effect» e «impact», se excluyó el vocabulario clínico y se sumó vocabulario de las narrativas. Corte en 2025 (corregido después).",
   "p": [],
   "n": null,
-  "how": "Ecuación registrada en b2g (eq-20261210T184056); el cambio respecto a la anterior lo decidió la analista a partir de los centrales y la periferia de la iteración previa.",
+  "how": "Ecuación registrada en b2g (eq-20261210T184056); el cambio respecto a la anterior lo decidió el equipo de análisis a partir de los centrales y la periferia de la iteración previa.",
   "ws": [],
   "src": [
    [
     "Procedencia",
-    "Conversación con el PO, sesión del 10 de diciembre de 2026"
+    "Sesión de trabajo del 10 de diciembre de 2026"
    ],
    [
     "Ecuación",
@@ -13843,12 +13858,12 @@
   "t": "Iteración 3: Corte en 2015. Se quitaron «empathy» y «compassion» como términos sueltos y se agregaron «charity» y «humanitarian aid».",
   "p": [],
   "n": null,
-  "how": "Ecuación registrada en b2g (eq-20261210T184801); el cambio respecto a la anterior lo decidió la analista a partir de los centrales y la periferia de la iteración previa.",
+  "how": "Ecuación registrada en b2g (eq-20261210T184801); el cambio respecto a la anterior lo decidió el equipo de análisis a partir de los centrales y la periferia de la iteración previa.",
   "ws": [],
   "src": [
    [
     "Procedencia",
-    "Conversación con el PO, sesión del 10 de diciembre de 2026"
+    "Sesión de trabajo del 10 de diciembre de 2026"
    ],
    [
     "Ecuación",
@@ -13867,12 +13882,12 @@
   "src": [
    [
     "Procedencia",
-    "Conversación con el PO, sesión del 10 de diciembre de 2026"
+    "Sesión de trabajo del 10 de diciembre de 2026"
    ]
   ]
  },
- "L-007": {
-  "id": "L-007",
+ "L-008": {
+  "id": "L-008",
   "k": "limitacion",
   "t": "La búsqueda principal quedó con 2.500 papers sembrados pero la base de b2g llegó a 20.210 tras el chain forward: los 17.710 citantes añadidos no están en este libro.",
   "p": [],
@@ -16448,8 +16463,8 @@
    ]
   ]
  },
- "L-008": {
-  "id": "L-008",
+ "L-009": {
+  "id": "L-009",
   "k": "limitacion",
   "t": "Que un paper tenga vocabulario de una narrativa no prueba que la estudie: «threat», «victim» o «humanitarian» aparecen también en papers sobre otros asuntos.",
   "p": [],
@@ -16539,7 +16554,7 @@
  "D-030": {
   "id": "D-030",
   "k": "dato",
-  "t": "3 papers aceptados por la regla R2: Nombrado a mano por la analista: tres síntesis (actitudes hacia personas ucranianas, información y actitudes, framing visual) y experimentos de security framing, tras ver el título.",
+  "t": "3 papers aceptados por la regla R2: Nombrado a mano por el equipo de análisis: tres síntesis (actitudes hacia personas ucranianas, información y actitudes, framing visual) y experimentos de security framing, tras ver el título.",
   "p": [
    76,
    885,
@@ -16636,7 +16651,7 @@
    196
   ],
   "n": 8,
-  "how": "Lectura de la analista sobre los títulos más centrales de la comunidad 1 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
+  "how": "Lectura del equipo de análisis sobre los títulos más centrales de la comunidad 1 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
   "ws": [
    "principal"
   ],
@@ -17243,7 +17258,7 @@
    211
   ],
   "n": 8,
-  "how": "Lectura de la analista sobre los títulos más centrales de la comunidad 5 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
+  "how": "Lectura del equipo de análisis sobre los títulos más centrales de la comunidad 5 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
   "ws": [
    "principal"
   ],
@@ -17591,7 +17606,7 @@
    134
   ],
   "n": 8,
-  "how": "Lectura de la analista sobre los títulos más centrales de la comunidad 2 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
+  "how": "Lectura del equipo de análisis sobre los títulos más centrales de la comunidad 2 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
   "ws": [
    "principal"
   ],
@@ -17857,7 +17872,7 @@
    1315
   ],
   "n": 8,
-  "how": "Lectura de la analista sobre los títulos más centrales de la comunidad 6 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
+  "how": "Lectura del equipo de análisis sobre los títulos más centrales de la comunidad 6 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
   "ws": [
    "principal"
   ],
@@ -18104,7 +18119,7 @@
    1074
   ],
   "n": 8,
-  "how": "Lectura de la analista sobre los títulos más centrales de la comunidad 4 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
+  "how": "Lectura del equipo de análisis sobre los títulos más centrales de la comunidad 4 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
   "ws": [
    "principal"
   ],
@@ -18238,7 +18253,7 @@
    1610
   ],
   "n": 8,
-  "how": "Lectura de la analista sobre los títulos más centrales de la comunidad 7 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
+  "how": "Lectura del equipo de análisis sobre los títulos más centrales de la comunidad 7 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
   "ws": [
    "principal"
   ],
@@ -18344,7 +18359,7 @@
    149
   ],
   "n": 8,
-  "how": "Lectura de la analista sobre los títulos más centrales de la comunidad 2 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
+  "how": "Lectura del equipo de análisis sobre los títulos más centrales de la comunidad 2 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
   "ws": [
    "securitizacion"
   ],
@@ -18540,7 +18555,7 @@
    67
   ],
   "n": 8,
-  "how": "Lectura de la analista sobre los títulos más centrales de la comunidad 4 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
+  "how": "Lectura del equipo de análisis sobre los títulos más centrales de la comunidad 4 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
   "ws": [
    "securitizacion"
   ],
@@ -18711,7 +18726,7 @@
    12
   ],
   "n": 8,
-  "how": "Lectura de la analista sobre los títulos más centrales de la comunidad 1 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
+  "how": "Lectura del equipo de análisis sobre los títulos más centrales de la comunidad 1 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
   "ws": [
    "securitizacion"
   ],
@@ -18877,7 +18892,7 @@
    24
   ],
   "n": 8,
-  "how": "Lectura de la analista sobre los títulos más centrales de la comunidad 0 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
+  "how": "Lectura del equipo de análisis sobre los títulos más centrales de la comunidad 0 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
   "ws": [
    "securitizacion"
   ],
@@ -19001,7 +19016,7 @@
    390
   ],
   "n": 8,
-  "how": "Lectura de la analista sobre los títulos más centrales de la comunidad 3 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
+  "how": "Lectura del equipo de análisis sobre los títulos más centrales de la comunidad 3 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
   "ws": [
    "securitizacion"
   ],
@@ -19132,7 +19147,7 @@
    157
   ],
   "n": 8,
-  "how": "Lectura de la analista sobre los títulos más centrales de la comunidad 6 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
+  "how": "Lectura del equipo de análisis sobre los títulos más centrales de la comunidad 6 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
   "ws": [
    "eurocentrismo"
   ],
@@ -19350,7 +19365,7 @@
    202
   ],
   "n": 8,
-  "how": "Lectura de la analista sobre los títulos más centrales de la comunidad 5 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
+  "how": "Lectura del equipo de análisis sobre los títulos más centrales de la comunidad 5 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
   "ws": [
    "eurocentrismo"
   ],
@@ -19537,7 +19552,7 @@
    433
   ],
   "n": 8,
-  "how": "Lectura de la analista sobre los títulos más centrales de la comunidad 10 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
+  "how": "Lectura del equipo de análisis sobre los títulos más centrales de la comunidad 10 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
   "ws": [
    "eurocentrismo"
   ],
@@ -19695,7 +19710,7 @@
    252
   ],
   "n": 8,
-  "how": "Lectura de la analista sobre los títulos más centrales de la comunidad 1 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
+  "how": "Lectura del equipo de análisis sobre los títulos más centrales de la comunidad 1 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
   "ws": [
    "eurocentrismo"
   ],
@@ -19839,7 +19854,7 @@
    501
   ],
   "n": 8,
-  "how": "Lectura de la analista sobre los títulos más centrales de la comunidad 2 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
+  "how": "Lectura del equipo de análisis sobre los títulos más centrales de la comunidad 2 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
   "ws": [
    "eurocentrismo"
   ],
@@ -19971,7 +19986,7 @@
    581
   ],
   "n": 8,
-  "how": "Lectura de la analista sobre los títulos más centrales de la comunidad 3 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
+  "how": "Lectura del equipo de análisis sobre los títulos más centrales de la comunidad 3 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
   "ws": [
    "eurocentrismo"
   ],
@@ -20083,7 +20098,7 @@
    703
   ],
   "n": 8,
-  "how": "Lectura de la analista sobre los títulos más centrales de la comunidad 0 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
+  "how": "Lectura del equipo de análisis sobre los títulos más centrales de la comunidad 0 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
   "ws": [
    "espana"
   ],
@@ -20296,7 +20311,7 @@
    529
   ],
   "n": 8,
-  "how": "Lectura de la analista sobre los títulos más centrales de la comunidad 4 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
+  "how": "Lectura del equipo de análisis sobre los títulos más centrales de la comunidad 4 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
   "ws": [
    "espana"
   ],
@@ -20446,7 +20461,7 @@
    1254
   ],
   "n": 8,
-  "how": "Lectura de la analista sobre los títulos más centrales de la comunidad 9 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
+  "how": "Lectura del equipo de análisis sobre los títulos más centrales de la comunidad 9 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
   "ws": [
    "espana"
   ],
@@ -20571,7 +20586,7 @@
    717
   ],
   "n": 8,
-  "how": "Lectura de la analista sobre los títulos más centrales de la comunidad 6 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
+  "how": "Lectura del equipo de análisis sobre los títulos más centrales de la comunidad 6 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
   "ws": [
    "espana"
   ],
@@ -20676,7 +20691,7 @@
    1693
   ],
   "n": 8,
-  "how": "Lectura de la analista sobre los títulos más centrales de la comunidad 5 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
+  "how": "Lectura del equipo de análisis sobre los títulos más centrales de la comunidad 5 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
   "ws": [
    "espana"
   ],
@@ -20773,7 +20788,7 @@
    2002
   ],
   "n": 8,
-  "how": "Lectura de la analista sobre los títulos más centrales de la comunidad 28 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
+  "how": "Lectura del equipo de análisis sobre los títulos más centrales de la comunidad 28 del acople bibliográfico (Leiden, calculado por b2g). El nombre es una interpretación; los papers listados son los 8 más centrales.",
   "ws": [
    "espana"
   ],
@@ -45277,8 +45292,8 @@
    ]
   ]
  },
- "L-009": {
-  "id": "L-009",
+ "L-010": {
+  "id": "L-010",
   "k": "limitacion",
   "t": "La búsqueda de España llegó al tope y 471 de sus 1.500 papers (31 %) estaban en idiomas fuera de alcance, sobre todo portugués: se descartaron después de sembrar, y la red de acople y las comunidades todavía incluyen esos papers.",
   "p": [],
@@ -45435,21 +45450,6 @@
    ]
   ]
  },
- "L-010": {
-  "id": "L-010",
-  "k": "limitacion",
-  "t": "La literatura gris (informes, guías, evaluaciones de campañas) no está en el corpus: OpenAlex indexa sobre todo literatura académica.",
-  "p": [],
-  "n": null,
-  "how": "Decisión del PO de abordarla después; no se corrió ninguna búsqueda de literatura gris.",
-  "ws": [],
-  "src": [
-   [
-    "Procedencia",
-    "Conversación con el PO, sesión del 10 de diciembre de 2026"
-   ]
-  ]
- },
  "L-011": {
   "id": "L-011",
   "k": "limitacion",
@@ -45468,7 +45468,7 @@
  "L-012": {
   "id": "L-012",
   "k": "limitacion",
-  "t": "El apartado 1.5 del TdR (posición oficial de ACNUR, con documentación interna) no se cubre aquí: requiere los documentos del Comité.",
+  "t": "El apartado 1.5 de los términos de referencia (posición oficial, con documentación interna) no se cubre aquí: requiere esos documentos.",
   "p": [],
   "n": null,
   "how": "Apartado fuera del alcance del mapa bibliográfico.",
